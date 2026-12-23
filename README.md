@@ -4,11 +4,7 @@
 
 ## About Me
 
-<img align="right" width="185" src="https://media1.tenor.com/m/s6eHxBGHvlIAAAAC/animation-cartoons.gif" alt="Developer coding illustration" />
-
 Final-year Computer Science & Engineering student at **VIT Bhopal University**, specializing in **Cloud Computing & Automation**. I enjoy building backend systems, working with cloud infrastructure, and understanding how reliable software runs in production. Alongside algorithmic problem-solving and DevOps workflows, I'm actively upskilling in AI, automation, and scalable system design to see how intelligent tooling fits into modern engineering. Motivated to pick up new technologies, sharpen my core fundamentals, and tackle real-world challenges that help me grow as a DevOps and backend engineer.
-
-<br clear="right"/>
 
 ## Tech Stack
 
